@@ -1,0 +1,27 @@
+.navbar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.navbar-card {
+    display: flex;
+    flex-direction: row;
+    margin: 2rem;
+    margin-top: 0.5rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 21px !important;
+}
+
+/* Contenedor de los botones AppKit */
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
